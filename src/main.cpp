@@ -1,18 +1,17 @@
 #include "raylib.h"
 
 int main() {
-    InitWindow(800, 450, "My Raylib Game");
-    SetTargetFPS(60);
+  InitWindow(800, 450, "Jail Game");
+  SetTargetFPS(60);
 
-    while (!WindowShouldClose()) {
-        BeginDrawing();
-        ClearBackground(RAYWHITE);
-        
-        DrawText("Hello, World!", 290, 200, 30, DARKGRAY);
-        
-        EndDrawing();
-    }
+  while (!WindowShouldClose()) {
+    BeginDrawing();
+    ClearBackground(RAYWHITE);
+    DrawText("Hello, World!", 290, 200, 30, DARKGRAY);
 
-    CloseWindow();
-    return 0;
+    EndDrawing();
+  }
+
+  CloseWindow();
+  return 0;
 }
